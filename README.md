@@ -51,12 +51,12 @@ docker run -p 8080:80 todo-app
 
 http://localhost:8080
 
+## Features
 
-## Screenshots
-
-Add project screenshots here.
-
-## Project Structure
+- Create new tasks
+- View all added tasks
+- Mark tasks as completed
+- Delete tasks
 
 ## Author
 
